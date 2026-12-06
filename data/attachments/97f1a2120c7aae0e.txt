@@ -1,1 +1,0 @@
-{'username': 'qa_67d5f69daae8', 'password': 'd3JvbmdfcGFzc3dvcmQ='}
