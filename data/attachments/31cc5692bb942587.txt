@@ -1,1 +1,0 @@
-{'id': '51710097-4f29-41af-8fa1-477d7cf38a55', 'cookie': 'cWFfYWRlMjhjYTlkZjE3MTc5ODgwMw==', 'prod_id': 1, 'flag': True}
